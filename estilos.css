@@ -1,0 +1,8 @@
+* {
+    background-color: aliceblue;
+}
+
+p, h {
+    font-family: 'Courier New', Courier, monospace;
+    color: brown;
+}
